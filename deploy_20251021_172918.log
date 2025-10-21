@@ -1,0 +1,29 @@
+[0;34m[INFO][0m =========================================
+[0;34m[INFO][0m Docker Deployment Script Started
+[0;34m[INFO][0m Log file: /c/Users/hp/Documents/Projects/hng-stage1/deploy_20251021_172918.log
+[0;34m[INFO][0m =========================================
+[0;34m[INFO][0m === Collecting Deployment Parameters ===
+[1;33m[WARNING][0m SSH key has insecure permissions: 444. Fixing...
+[0;32m[SUCCESS][0m All parameters collected successfully
+[0;34m[INFO][0m Repository: https://github.com/khadree/student-project-tracker.git
+[0;34m[INFO][0m Branch: master
+[0;34m[INFO][0m Server: ubuntu@18.200.235.255
+[0;34m[INFO][0m Application Port: 8000
+[0;34m[INFO][0m === Cloning Repository ===
+[1;33m[WARNING][0m Repository directory already exists: /c/Users/hp/Documents/Projects/hng-stage1/student-project-tracker
+[0;34m[INFO][0m Pulling latest changes...
+From https://github.com/khadree/student-project-tracker
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+[0;34m[INFO][0m Checking out branch: master
+Your branch is up to date with 'origin/master'.
+Already on 'master'
+[0;32m[SUCCESS][0m Repository cloned/updated successfully
+[0;34m[INFO][0m === Verifying Docker Configuration Files ===
+[0;32m[SUCCESS][0m Found Dockerfile
+[0;34m[INFO][0m === Testing SSH Connection ===
+./deploy.sh: line 317: ssh -i C:\Users\hp\Downloads\HNG-Key.pem -o StrictHostKeyChecking=no -o ConnectTimeout=10 -o BatchMode=yes ubuntu@18.200.235.255: No such file or directory
+[0;31m[ERROR][0m Failed to establish SSH connection
+[0;31m[ERROR][0m SSH connection failed
+[0;31m[ERROR][0m Script failed with exit code: 2
+[0;31m[ERROR][0m Check log file for details: /c/Users/hp/Documents/Projects/hng-stage1/deploy_20251021_172918.log

@@ -1,0 +1,9 @@
+[0;34m[INFO][0m =========================================
+[0;34m[INFO][0m Docker Deployment Script Started
+[0;34m[INFO][0m Log file: /c/Users/hp/Documents/Projects/hng-stage1/deploy_20251021_170559.log
+[0;34m[INFO][0m =========================================
+[0;34m[INFO][0m === Collecting Deployment Parameters ===
+[0;31m[ERROR][0m SSH key not found: 907766
+[0;31m[ERROR][0m Script interrupted by user
+[0;31m[ERROR][0m Script failed with exit code: 130
+[0;31m[ERROR][0m Check log file for details: /c/Users/hp/Documents/Projects/hng-stage1/deploy_20251021_170559.log
